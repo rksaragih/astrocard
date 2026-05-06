@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/home.unity
+    guid: 2035865996eb284489a2a6fbf269a352
+  - enabled: 1
+    path: Assets/Scenes/astroCard_app.unity
+    guid: 4c7065c090fca5c47a9f853d52389465
+  - enabled: 1
+    path: Assets/Scenes/about.unity
+    guid: fc11bfc73164f8549999d5a65d035326
+  - enabled: 1
+    path: Assets/Scenes/neptune.unity
+    guid: 3129ffaf658cef34aaaee2a21a49b81f
+  - enabled: 1
+    path: Assets/Scenes/info.unity
+    guid: 2ffac41e2169c314ab27475371fae2e9
+  - enabled: 1
+    path: Assets/Scenes/mercury.unity
+    guid: d37be37c3d0fa9446821fa1aee567180
+  - enabled: 1
+    path: Assets/Scenes/venus.unity
+    guid: 049e98ed42cb3724d83fe34dfe0007c9
+  - enabled: 1
+    path: Assets/Scenes/earth.unity
+    guid: 32c8395f76d336f4b9f433eb54c21407
+  - enabled: 1
+    path: Assets/Scenes/mars.unity
+    guid: 91382c1a5f9fd7647909425b5b75cef5
+  - enabled: 1
+    path: Assets/Scenes/jupiter.unity
+    guid: b4ae605bb7bdba642828bd0e80c504d6
+  - enabled: 1
+    path: Assets/Scenes/saturn.unity
+    guid: 5f8597a6a50607247805f5e07bb89c91
+  - enabled: 1
+    path: Assets/Scenes/uranus.unity
+    guid: 89246f78432e12d44b731be82412790b
+  m_configObjects: {}
